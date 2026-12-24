@@ -64,3 +64,9 @@ Use `./dev/ci.sh all` for full pre-PR validation when the scope warrants it. Doc
 ## Task References
 
 The architecture map routes task-specific documentation. Consult `docs/book/src/contributing/agent-guidelines.md` only for detailed agent examples, risk and stability policy, skill discovery, and protected operational documents. Do not skip a required contract because it is no longer embedded in this bootstrap file.
+
+## Private project history
+
+When prior decisions matter, search `$(git rev-parse --git-path codex-private/history.md)`
+if present. Read only relevant sections. Treat old notes as context, verify current
+facts, and keep private details out of tracked files.
